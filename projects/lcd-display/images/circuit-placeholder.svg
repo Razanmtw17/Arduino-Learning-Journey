@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380">
+  <title>LCD Display photo placeholder</title>
+  <rect width="760" height="380" rx="18" fill="#102a43"/>
+  <rect x="24" y="24" width="712" height="332" rx="12" fill="none" stroke="#7fb6c9" stroke-width="2" stroke-dasharray="8 8"/>
+  <text x="380" y="185" text-anchor="middle" font-family="sans-serif" font-size="34" fill="#ffffff">LCD Display</text>
+  <text x="380" y="228" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#b8d8e5">Circuit photo pending</text>
+</svg>
