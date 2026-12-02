@@ -1,17 +1,17 @@
 # Arduino Learning Journey
 
-A collection of beginner Arduino projects covering digital output, button input, and LCDs. Each project page has a build goal, a parts checklist, a wiring record, a sketch section, and space for photos and troubleshooting notes.
+Seven project pages documenting eight Arduino sketches on an ELEGOO UNO R3. LED Blink includes both onboard and external LED exercises.
 
-| Project | Learning objective |
+| Project | What it covers |
 | --- | --- |
-| [LED Blink](projects/led-blink/README.md) | Blink an LED at a fixed interval. |
-| [Traffic Light](projects/traffic-light/README.md) | Cycle through red, yellow, and green traffic light states. |
-| [Push Button LED](projects/push-button-led/README.md) | Use a push button to control an LED. |
-| [LED Toggle](projects/led-toggle/README.md) | Toggle the LED state on a button press. |
-| [LCD Display](projects/lcd-display/README.md) | Display a message on an LCD. |
-| [LCD Counter](projects/lcd-counter/README.md) | Show the current count on an LCD. |
-| [Counter with Reset](projects/counter-with-reset/README.md) | Return the counter to its initial value with a reset input. |
+| [LED Blink](projects/led-blink/README.md) | Blink an LED once per second using the onboard LED and then an external LED. |
+| [Traffic Light](projects/traffic-light/README.md) | Cycle through red, green, and yellow LEDs. |
+| [Push Button LED](projects/push-button-led/README.md) | Turn on an LED while a push button is pressed. |
+| [LED Toggle](projects/led-toggle/README.md) | Toggle the LED on or off with each new button press. |
+| [LCD Display](projects/lcd-display/README.md) | Display two lines of text on a 16×2 LCD. |
+| [LCD Counter](projects/lcd-counter/README.md) | Increment the count on the LCD with each new button press. |
+| [Counter with Reset](projects/counter-with-reset/README.md) | Count button presses and reset the count to zero using a separate button. |
 
-## Build status
+## Documentation status
 
-Project pages are ready for documentation. Original sketches and confirmed wiring details are pending. The placeholder images will be replaced with photos of the builds.
+The parts, wiring, and sketches come from the Arduino course notes. The project pages identify reconstructed sketches, sample values or text, and any changes still awaiting confirmation. Circuit photos currently use placeholders.

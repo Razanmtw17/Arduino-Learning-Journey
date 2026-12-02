@@ -1,42 +1,36 @@
 # LCD Counter
 
-Show the current count on an LCD.
+Increment the count on the LCD with each new button press.
 
 ## Components
 
-Suggested checklist. Confirm the exact parts and quantities against the original build.
-
-| Component | Quantity / specification |
-| --- | --- |
-| Arduino board | To confirm |
-| LCD module | To confirm |
-| jumper wires | To confirm |
-| additional input components if required by the sketch | To confirm |
+- 1 ELEGOO UNO R3
+- 1 USB cable
+- 1 breadboard
+- 1 LCD 1602 (16×2)
+- 1 B103 10 kΩ potentiometer
+- 1 × 220 Ω resistor
+- 1 push button
+- About 16–17 jumper wires
 
 ## Wiring
 
-| Connection to document | Board pin / destination |
-| --- | --- |
-| LCD power, ground, interface pins, and any counter input | Pending the original sketch and wiring notes |
+Reuse the [LCD Display wiring](../lcd-display/README.md#wiring). Connect one button terminal to D7 and the other to GND. The sketch enables the internal pull-up on D7.
 
 ## Arduino sketch
 
-Original sketch pending. Save the original as `lcd-counter.ino` in this folder, then link to it here. Record the board and any required libraries alongside the sketch.
+Adapted from the final counter sketch in the course notes by keeping the increment behavior.
 
-## Build and verify
+- [LCD Counter](lcd-counter.ino)
 
-1. Confirm the board and wiring against the original sketch.
-2. Open the sketch in Arduino IDE, select the board and port, then upload it.
-3. Check what increments the count and whether digit boundaries display correctly.
+Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and upload. The LCD sketches use the LiquidCrystal library.
+
+## Challenges and solutions
+
+Use edge detection so holding the button does not repeatedly increment the count. Check that a new press updates the second row.
 
 ## Photos
 
 ![Placeholder for the LCD Counter circuit photo](images/circuit-placeholder.svg)
 
-Add a photo of the circuit to `images/` and replace the image path above.
-
-## Challenges and solutions
-
-| Observed issue | Change made | How the fix was checked |
-| --- | --- | --- |
-| Pending build notes | — | — |
+Replace this placeholder with a build photo when available.

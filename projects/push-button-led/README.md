@@ -1,43 +1,38 @@
 # Push Button LED
 
-Use a push button to control an LED.
+Turn on an LED while a push button is pressed.
 
 ## Components
 
-Suggested checklist. Confirm the exact parts and quantities against the original build.
-
-| Component | Quantity / specification |
-| --- | --- |
-| Arduino board | To confirm |
-| push button | To confirm |
-| LED | To confirm |
-| current-limiting resistor | To confirm |
-| breadboard and jumper wires | To confirm |
+- 1 ELEGOO UNO R3
+- 1 USB cable
+- 1 breadboard
+- 1 LED
+- 1 series resistor
+- 1 push button
+- At least 4 jumper wires
 
 ## Wiring
 
-| Connection to document | Board pin / destination |
+| Component | Connection in this sketch |
 | --- | --- |
-| Button input, LED output, and GND | Pending the original sketch and wiring notes |
+| LED | D8 → series resistor → LED anode. Cathode → GND. |
+| Push button | D7 → button → GND. |
 
 ## Arduino sketch
 
-Original sketch pending. Save the original as `push-button-led.ino` in this folder, then link to it here. Record the board and any required libraries alongside the sketch.
+Reconstructed from the course notes. D8 and D7 are proposed connections for this sketch. The final original sketch and pin assignments are pending confirmation.
 
-## Build and verify
+- [Push Button LED](push-button-led.ino)
 
-1. Confirm the board and wiring against the original sketch.
-2. Open the sketch in Arduino IDE, select the board and port, then upload it.
-3. Compare the LED behavior when the button is pressed and released.
+Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and upload.
+
+## Challenges and solutions
+
+With the internal pull-up enabled, a press reads LOW. Check that the LED turns on while the button is held and goes out when released.
 
 ## Photos
 
 ![Placeholder for the Push Button LED circuit photo](images/circuit-placeholder.svg)
 
-Add a photo of the circuit to `images/` and replace the image path above.
-
-## Challenges and solutions
-
-| Observed issue | Change made | How the fix was checked |
-| --- | --- | --- |
-| Pending build notes | — | — |
+Replace this placeholder with a build photo when available.

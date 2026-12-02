@@ -1,42 +1,40 @@
 # Traffic Light
 
-Cycle through red, yellow, and green traffic light states.
+Cycle through red, green, and yellow LEDs.
 
 ## Components
 
-Suggested checklist. Confirm the exact parts and quantities against the original build.
-
-| Component | Quantity / specification |
-| --- | --- |
-| Arduino board | To confirm |
-| red, yellow, and green LEDs | To confirm |
-| one current-limiting resistor per LED | To confirm |
-| breadboard and jumper wires | To confirm |
+- 1 ELEGOO UNO R3
+- 1 USB cable
+- 1 breadboard
+- 1 red LED, 1 yellow LED, 1 green LED
+- 3 series resistors
+- At least 4 jumper wires
 
 ## Wiring
 
-| Connection to document | Board pin / destination |
-| --- | --- |
-| Red, yellow, and green outputs and GND | Pending the original sketch and wiring notes |
+| Output | Arduino pin | Series resistor shown in notes |
+| --- | --- | --- |
+| Red | D8 | 220 Ω |
+| Yellow | D6 | 330 Ω |
+| Green | D7 | 330 Ω |
+
+Connect each output through its resistor to the LED anode. Connect all three cathodes to common GND.
 
 ## Arduino sketch
 
-Original sketch pending. Save the original as `traffic-light.ino` in this folder, then link to it here. Record the board and any required libraries alongside the sketch.
+Reconstructed from the course notes. Timing, pin assignments, and resistor values below apply to this reconstruction. The final original sketch and exact wiring are pending confirmation.
 
-## Build and verify
+- [Traffic Light](traffic-light.ino)
 
-1. Confirm the board and wiring against the original sketch.
-2. Open the sketch in Arduino IDE, select the board and port, then upload it.
-3. Verify that the order and duration of each light match the sketch.
+Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and upload.
+
+## Challenges and solutions
+
+Check each LED individually before verifying the full sequence. The reconstruction uses red for 3 seconds, green for 3 seconds, and yellow for 1 second.
 
 ## Photos
 
 ![Placeholder for the Traffic Light circuit photo](images/circuit-placeholder.svg)
 
-Add a photo of the circuit to `images/` and replace the image path above.
-
-## Challenges and solutions
-
-| Observed issue | Change made | How the fix was checked |
-| --- | --- | --- |
-| Pending build notes | — | — |
+Replace this placeholder with a build photo when available.

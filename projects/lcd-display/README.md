@@ -1,41 +1,51 @@
 # LCD Display
 
-Display a message on an LCD.
+Display two lines of text on a 16×2 LCD.
 
 ## Components
 
-Suggested checklist. Confirm the exact parts and quantities against the original build.
-
-| Component | Quantity / specification |
-| --- | --- |
-| Arduino board | To confirm |
-| LCD module | To confirm |
-| jumper wires | To confirm |
+- 1 ELEGOO UNO R3
+- 1 USB cable
+- 1 breadboard
+- 1 LCD 1602 (16×2)
+- 1 B103 10 kΩ potentiometer
+- 1 × 220 Ω resistor
+- About 14–15 male-to-male jumper wires
 
 ## Wiring
 
-| Connection to document | Board pin / destination |
-| --- | --- |
-| LCD power, ground, and interface pins | Pending the original sketch and wiring notes |
+| LCD pin | Signal | Connection |
+| --- | --- | --- |
+| 1 | VSS | GND |
+| 2 | VDD | 5 V |
+| 3 | VO | Potentiometer center pin |
+| 4 | RS | D12 |
+| 5 | RW | GND |
+| 6 | E | D11 |
+| 7–10 | D0–D3 | Leave unconnected |
+| 11 | D4 | D5 |
+| 12 | D5 | D4 |
+| 13 | D6 | D3 |
+| 14 | D7 | D2 |
+| 15 | A | 5 V through 220 Ω |
+| 16 | K | GND |
+
+Connect the potentiometer’s outer pins to GND and 5 V. Connect the breadboard power rails to Arduino 5 V and GND.
 
 ## Arduino sketch
 
-Original sketch pending. Save the original as `lcd-display.ino` in this folder, then link to it here. Record the board and any required libraries alongside the sketch.
+The sketch uses the original LCD initialization from the course notes with sample display text.
 
-## Build and verify
+- [LCD Display](lcd-display.ino)
 
-1. Confirm the board and wiring against the original sketch.
-2. Open the sketch in Arduino IDE, select the board and port, then upload it.
-3. Check contrast, the module’s interface, and the text shown on each row.
+Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and upload. The LCD sketches use the LiquidCrystal library.
+
+## Challenges and solutions
+
+When the LCD showed blocks instead of text, the course notes record adjusting the contrast potentiometer and uploading the sketch again.
 
 ## Photos
 
 ![Placeholder for the LCD Display circuit photo](images/circuit-placeholder.svg)
 
-Add a photo of the circuit to `images/` and replace the image path above.
-
-## Challenges and solutions
-
-| Observed issue | Change made | How the fix was checked |
-| --- | --- | --- |
-| Pending build notes | — | — |
+Replace this placeholder with a build photo when available.

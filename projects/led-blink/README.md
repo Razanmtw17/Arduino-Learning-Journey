@@ -1,42 +1,36 @@
 # LED Blink
 
-Blink an LED at a fixed interval.
+Blink an LED once per second using the onboard LED and then an external LED.
 
 ## Components
 
-Suggested checklist. Confirm the exact parts and quantities against the original build.
-
-| Component | Quantity / specification |
+| Variant | Parts |
 | --- | --- |
-| Arduino board | To confirm |
-| LED | To confirm |
-| current-limiting resistor | To confirm |
-| breadboard and jumper wires | To confirm |
+| Built-in | 1 ELEGOO UNO R3, 1 USB cable, and the board’s built-in LED |
+| External | 1 ELEGOO UNO R3, 1 USB cable, 1 breadboard, 1 LED, 1 × 330 Ω resistor, and 2 male-to-male jumper wires |
 
 ## Wiring
 
-| Connection to document | Board pin / destination |
+| Variant | Connections |
 | --- | --- |
-| LED output and GND | Pending the original sketch and wiring notes |
+| Built-in | Onboard LED on D13. No external wiring. |
+| External | D8 → 330 Ω resistor → LED anode (+). LED cathode (−) → GND. |
 
 ## Arduino sketch
 
-Original sketch pending. Save the original as `led-blink.ino` in this folder, then link to it here. Record the board and any required libraries alongside the sketch.
+Two sketches recovered from the course notes.
 
-## Build and verify
+- [Built-in LED blink](built-in-blink/built-in-blink.ino)
+- [External LED blink](external-blink/external-blink.ino)
 
-1. Confirm the board and wiring against the original sketch.
-2. Open the sketch in Arduino IDE, select the board and port, then upload it.
-3. Check LED polarity, then compare the on/off interval with the sketch.
+Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and upload.
+
+## Challenges and solutions
+
+Check that the external LED is oriented correctly and that the resistor is in series. Both sketches turn the LED on for one second and off for one second.
 
 ## Photos
 
 ![Placeholder for the LED Blink circuit photo](images/circuit-placeholder.svg)
 
-Add a photo of the circuit to `images/` and replace the image path above.
-
-## Challenges and solutions
-
-| Observed issue | Change made | How the fix was checked |
-| --- | --- | --- |
-| Pending build notes | — | — |
+Replace this placeholder with a build photo when available.

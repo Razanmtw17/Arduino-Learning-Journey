@@ -1,43 +1,41 @@
 # Counter with Reset
 
-Return the counter to its initial value with a reset input.
+Count button presses and reset the count to zero using a separate button.
 
 ## Components
 
-Suggested checklist. Confirm the exact parts and quantities against the original build.
-
-| Component | Quantity / specification |
-| --- | --- |
-| Arduino board | To confirm |
-| LCD module | To confirm |
-| reset push button | To confirm |
-| jumper wires | To confirm |
-| additional input components if required by the sketch | To confirm |
+- 1 ELEGOO UNO R3
+- 1 USB cable
+- 1 breadboard
+- 1 LCD 1602 (16×2)
+- 1 B103 10 kΩ potentiometer
+- 1 × 220 Ω resistor
+- 2 push buttons
+- About 18–19 jumper wires
 
 ## Wiring
 
-| Connection to document | Board pin / destination |
-| --- | --- |
-| LCD connections, reset input, and any counter input | Pending the original sketch and wiring notes |
+Reuse the [LCD Display wiring](../lcd-display/README.md#wiring).
+
+| Button | Signal | Other terminal |
+| --- | --- | --- |
+| Increment | D7 | GND |
+| Reset | D6 | GND |
 
 ## Arduino sketch
 
-Original sketch pending. Save the original as `counter-with-reset.ino` in this folder, then link to it here. Record the board and any required libraries alongside the sketch.
+The course notes identify this as the sketch Razan wrote, with a correction to clear the remaining 15 characters. The correction is pending a hardware retest.
 
-## Build and verify
+- [Counter with Reset](counter-with-reset.ino)
 
-1. Confirm the board and wiring against the original sketch.
-2. Open the sketch in Arduino IDE, select the board and port, then upload it.
-3. Check incrementing, resetting, and incrementing again after reset.
+Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and upload. The LCD sketches use the LiquidCrystal library.
+
+## Challenges and solutions
+
+The LCD retained trailing digits after reset. The sketch prints zero followed by 15 spaces to clear the rest of the second row. Retest by counting past 9 and then pressing reset.
 
 ## Photos
 
 ![Placeholder for the Counter with Reset circuit photo](images/circuit-placeholder.svg)
 
-Add a photo of the circuit to `images/` and replace the image path above.
-
-## Challenges and solutions
-
-| Observed issue | Change made | How the fix was checked |
-| --- | --- | --- |
-| Pending build notes | — | — |
+Replace this placeholder with a build photo when available.
