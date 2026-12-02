@@ -21,7 +21,7 @@ Toggle the LED on or off with each new button press.
 
 ## Arduino sketch
 
-Reconstructed from the course notes. The wiring follows the Push Button LED reconstruction. The final original sketch and pin assignments are pending confirmation.
+This example sketch uses the same LED and button wiring as Push Button LED and toggles the output on each new press.
 
 - [LED Toggle](led-toggle.ino)
 

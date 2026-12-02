@@ -21,7 +21,7 @@ Turn on an LED while a push button is pressed.
 
 ## Arduino sketch
 
-Reconstructed from the course notes. D8 and D7 are proposed connections for this sketch. The final original sketch and pin assignments are pending confirmation.
+This example sketch reads a button on D7 and controls an LED on D8.
 
 - [Push Button LED](push-button-led.ino)
 

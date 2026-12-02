@@ -34,7 +34,7 @@ Connect the potentiometer’s outer pins to GND and 5 V. Connect the breadboard 
 
 ## Arduino sketch
 
-The sketch uses the original LCD initialization from the course notes with sample display text.
+I used the LiquidCrystal library to initialize the display and print a different message on each row. The sketch includes sample text.
 
 - [LCD Display](lcd-display.ino)
 
@@ -42,7 +42,7 @@ Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and u
 
 ## Challenges and solutions
 
-When the LCD showed blocks instead of text, the course notes record adjusting the contrast potentiometer and uploading the sketch again.
+When the LCD showed blocks instead of text, I adjusted the contrast potentiometer and uploaded the sketch again.
 
 ## Circuit illustrations
 

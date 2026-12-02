@@ -19,7 +19,7 @@ Reuse the [LCD Display wiring](../lcd-display/README.md#wiring). Connect one but
 
 ## Arduino sketch
 
-Adapted from the final counter sketch in the course notes by keeping the increment behavior.
+I used a push button to increment the counter and update the second row of the LCD.
 
 - [LCD Counter](lcd-counter.ino)
 

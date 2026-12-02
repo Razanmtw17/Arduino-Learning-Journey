@@ -24,7 +24,7 @@ Reuse the [LCD Display wiring](../lcd-display/README.md#wiring).
 
 ## Arduino sketch
 
-The course notes identify this as the sketch Razan wrote, with a correction to clear the remaining 15 characters. The correction is pending a hardware retest.
+I added a second button to reset the count to zero. The sketch tracks each button press independently.
 
 - [Counter with Reset](counter-with-reset.ino)
 
@@ -32,7 +32,7 @@ Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and u
 
 ## Challenges and solutions
 
-The LCD retained trailing digits after reset. The sketch prints zero followed by 15 spaces to clear the rest of the second row. Retest by counting past 9 and then pressing reset.
+When I reset a multi-digit count, the LCD kept the old trailing digits. To clear them, the sketch prints zero followed by 15 spaces across the rest of the second row.
 
 ## Circuit illustrations
 

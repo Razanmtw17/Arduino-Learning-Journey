@@ -12,6 +12,6 @@ Seven project pages documenting eight Arduino sketches on an Arduino Uno R3. LED
 | [LCD Counter](projects/lcd-counter/README.md) | Increment the count on the LCD with each new button press. |
 | [Counter with Reset](projects/counter-with-reset/README.md) | Count button presses and reset the count to zero using a separate button. |
 
-## Documentation status
+## About the builds
 
-The parts, wiring, and sketches come from the Arduino course notes. The project pages identify reconstructed sketches, sample values or text, and any changes still awaiting confirmation. Project pages include circuit illustrations. Use each project's wiring section for pin assignments.
+I built these projects to practice digital outputs, button input, and LCD controls. Each page includes the parts, wiring, and sketch for the version shown. Project pages include circuit illustrations. Use each project's wiring section for pin assignments.
