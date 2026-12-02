@@ -23,7 +23,7 @@ Connect each output through its resistor to the LED anode. Connect all three cat
 
 ## Arduino sketch
 
-This example sketch sequences three LEDs using the pin assignments below.
+This example sketch sequences three LEDs using the pin assignments above.
 
 - [Traffic Light](traffic-light.ino)
 
