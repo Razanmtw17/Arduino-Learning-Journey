@@ -31,8 +31,8 @@ Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and u
 
 With the internal pull-up enabled, a press reads LOW. Check that the LED turns on while the button is held and goes out when released.
 
-## Photos
+## Circuit illustrations
 
-![Placeholder for the Push Button LED circuit photo](images/circuit-placeholder.svg)
+![Arduino circuit illustration for push button led](images/push-button-led.jpg)
 
-Replace this placeholder with a build photo when available.
+Use the wiring section above for pin assignments.

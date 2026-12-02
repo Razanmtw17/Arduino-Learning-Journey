@@ -34,8 +34,8 @@ Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and u
 
 The LCD retained trailing digits after reset. The sketch prints zero followed by 15 spaces to clear the rest of the second row. Retest by counting past 9 and then pressing reset.
 
-## Photos
+## Circuit illustrations
 
-![Placeholder for the Counter with Reset circuit photo](images/circuit-placeholder.svg)
+![Arduino circuit illustration for counter with reset](images/counter-with-reset.jpg)
 
-Replace this placeholder with a build photo when available.
+Use the wiring section above for pin assignments.

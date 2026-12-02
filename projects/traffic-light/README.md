@@ -33,8 +33,8 @@ Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and u
 
 Check each LED individually before verifying the full sequence. The reconstruction uses red for 3 seconds, green for 3 seconds, and yellow for 1 second.
 
-## Photos
+## Circuit illustrations
 
-![Placeholder for the Traffic Light circuit photo](images/circuit-placeholder.svg)
+![Arduino circuit illustration for traffic light](images/traffic-light.jpg)
 
-Replace this placeholder with a build photo when available.
+Use the wiring section above for pin assignments.

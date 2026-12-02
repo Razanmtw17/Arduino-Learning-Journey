@@ -44,8 +44,8 @@ Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and u
 
 When the LCD showed blocks instead of text, the course notes record adjusting the contrast potentiometer and uploading the sketch again.
 
-## Photos
+## Circuit illustrations
 
-![Placeholder for the LCD Display circuit photo](images/circuit-placeholder.svg)
+![Arduino circuit illustration for lcd display](images/lcd-display.jpg)
 
-Replace this placeholder with a build photo when available.
+Use the wiring section above for pin assignments.

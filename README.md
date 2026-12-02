@@ -14,4 +14,4 @@ Seven project pages documenting eight Arduino sketches on an Arduino Uno R3. LED
 
 ## Documentation status
 
-The parts, wiring, and sketches come from the Arduino course notes. The project pages identify reconstructed sketches, sample values or text, and any changes still awaiting confirmation. Circuit photos currently use placeholders.
+The parts, wiring, and sketches come from the Arduino course notes. The project pages identify reconstructed sketches, sample values or text, and any changes still awaiting confirmation. Project pages include circuit illustrations. Use each project's wiring section for pin assignments.

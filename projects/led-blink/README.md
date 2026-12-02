@@ -30,8 +30,10 @@ Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and u
 
 Check that the external LED is oriented correctly and that the resistor is in series. Both sketches turn the LED on for one second and off for one second.
 
-## Photos
+## Circuit illustrations
 
-![Placeholder for the LED Blink circuit photo](images/circuit-placeholder.svg)
+![Arduino circuit illustration for built in blink](images/built-in-blink.jpg)
 
-Replace this placeholder with a build photo when available.
+![Arduino circuit illustration for external blink](images/external-blink.jpg)
+
+Use the wiring section above for pin assignments.

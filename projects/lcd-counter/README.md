@@ -29,8 +29,8 @@ Open the sketch in Arduino IDE, select Arduino Uno and the board’s port, and u
 
 Use edge detection so holding the button does not repeatedly increment the count. Check that a new press updates the second row.
 
-## Photos
+## Circuit illustrations
 
-![Placeholder for the LCD Counter circuit photo](images/circuit-placeholder.svg)
+![Arduino circuit illustration for lcd counter](images/lcd-counter.jpg)
 
-Replace this placeholder with a build photo when available.
+Use the wiring section above for pin assignments.
