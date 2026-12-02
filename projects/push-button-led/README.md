@@ -4,7 +4,7 @@ Turn on an LED while a push button is pressed.
 
 ## Components
 
-- 1 ELEGOO UNO R3
+- 1 Arduino Uno R3
 - 1 USB cable
 - 1 breadboard
 - 1 LED

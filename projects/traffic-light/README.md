@@ -4,7 +4,7 @@ Cycle through red, green, and yellow LEDs.
 
 ## Components
 
-- 1 ELEGOO UNO R3
+- 1 Arduino Uno R3
 - 1 USB cable
 - 1 breadboard
 - 1 red LED, 1 yellow LED, 1 green LED

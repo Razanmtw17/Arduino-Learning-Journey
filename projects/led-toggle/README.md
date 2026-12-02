@@ -4,7 +4,7 @@ Toggle the LED on or off with each new button press.
 
 ## Components
 
-- 1 ELEGOO UNO R3
+- 1 Arduino Uno R3
 - 1 USB cable
 - 1 breadboard
 - 1 LED

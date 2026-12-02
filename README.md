@@ -1,6 +1,6 @@
 # Arduino Learning Journey
 
-Seven project pages documenting eight Arduino sketches on an ELEGOO UNO R3. LED Blink includes both onboard and external LED exercises.
+Seven project pages documenting eight Arduino sketches on an Arduino Uno R3. LED Blink includes both onboard and external LED exercises.
 
 | Project | What it covers |
 | --- | --- |

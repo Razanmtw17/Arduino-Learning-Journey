@@ -4,10 +4,13 @@ Blink an LED once per second using the onboard LED and then an external LED.
 
 ## Components
 
-| Variant | Parts |
+| Component | Quantity / specification |
 | --- | --- |
-| Built-in | 1 ELEGOO UNO R3, 1 USB cable, and the board’s built-in LED |
-| External | 1 ELEGOO UNO R3, 1 USB cable, 1 breadboard, 1 LED, 1 × 330 Ω resistor, and 2 male-to-male jumper wires |
+| Arduino board | 1 × Arduino Uno R3 |
+| USB cable | 1 |
+| LED | 1 onboard LED or 1 external LED |
+| Current-limiting resistor | 1 × 330 Ω for the external LED |
+| Breadboard and jumper wires | 1 breadboard and 2 male-to-male jumper wires for the external LED |
 
 ## Wiring
 
@@ -17,8 +20,6 @@ Blink an LED once per second using the onboard LED and then an external LED.
 | External | D8 → 330 Ω resistor → LED anode (+). LED cathode (−) → GND. |
 
 ## Arduino sketch
-
-Two sketches recovered from the course notes.
 
 - [Built-in LED blink](built-in-blink/built-in-blink.ino)
 - [External LED blink](external-blink/external-blink.ino)
