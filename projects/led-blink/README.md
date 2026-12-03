@@ -4,7 +4,7 @@ Blink an LED once per second using the onboard LED and then an external LED.
 
 ## Components
 
-| Component | Quantity / specification |
+| **Component** | **Quantity / specification** |
 | --- | --- |
 | Arduino board | 1 × Arduino Uno R3 |
 | USB cable | 1 |

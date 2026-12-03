@@ -4,12 +4,13 @@ Cycle through red, green, and yellow LEDs.
 
 ## Components
 
-- 1 Arduino Uno R3
-- 1 USB cable
-- 1 breadboard
-- 1 red LED, 1 yellow LED, 1 green LED
-- 3 series resistors
-- At least 4 jumper wires
+| **Component** | **Quantity / specification** |
+| --- | --- |
+| Arduino board | 1 × Arduino Uno R3 |
+| USB cable | 1 |
+| LED | 3 total (1 red, 1 yellow, 1 green) |
+| Current-limiting resistor | 3 (1 per LED) |
+| Breadboard and jumper wires | 1 breadboard and at least 4 jumper wires |
 
 ## Wiring
 

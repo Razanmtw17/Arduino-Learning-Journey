@@ -4,13 +4,14 @@ Display two lines of text on a 16×2 LCD.
 
 ## Components
 
-- 1 Arduino Uno R3
-- 1 USB cable
-- 1 breadboard
-- 1 LCD 1602 (16×2)
-- 1 B103 10 kΩ potentiometer
-- 1 × 220 Ω resistor
-- About 14–15 male-to-male jumper wires
+| **Component** | **Quantity / specification** |
+| --- | --- |
+| Arduino board | 1 × Arduino Uno R3 |
+| USB cable | 1 |
+| LCD | 1 × LCD 1602 (16×2) |
+| Potentiometer | 1 × B103, 10 kΩ |
+| Current-limiting resistor | 1 × 220 Ω |
+| Breadboard and jumper wires | 1 breadboard and about 14–15 male-to-male jumper wires |
 
 ## Wiring
 

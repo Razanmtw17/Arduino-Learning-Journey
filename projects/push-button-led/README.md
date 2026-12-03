@@ -4,13 +4,14 @@ Turn on an LED while a push button is pressed.
 
 ## Components
 
-- 1 Arduino Uno R3
-- 1 USB cable
-- 1 breadboard
-- 1 LED
-- 1 series resistor
-- 1 push button
-- At least 4 jumper wires
+| **Component** | **Quantity / specification** |
+| --- | --- |
+| Arduino board | 1 × Arduino Uno R3 |
+| USB cable | 1 |
+| LED | 1 |
+| Current-limiting resistor | 1 |
+| Push button | 1 |
+| Breadboard and jumper wires | 1 breadboard and at least 4 jumper wires |
 
 ## Wiring
 

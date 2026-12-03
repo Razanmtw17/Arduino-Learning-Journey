@@ -4,14 +4,15 @@ Count button presses and reset the count to zero using a separate button.
 
 ## Components
 
-- 1 Arduino Uno R3
-- 1 USB cable
-- 1 breadboard
-- 1 LCD 1602 (16×2)
-- 1 B103 10 kΩ potentiometer
-- 1 × 220 Ω resistor
-- 2 push buttons
-- About 18–19 jumper wires
+| **Component** | **Quantity / specification** |
+| --- | --- |
+| Arduino board | 1 × Arduino Uno R3 |
+| USB cable | 1 |
+| LCD | 1 × LCD 1602 (16×2) |
+| Potentiometer | 1 × B103, 10 kΩ |
+| Current-limiting resistor | 1 × 220 Ω |
+| Push button | 2 |
+| Breadboard and jumper wires | 1 breadboard and about 18–19 jumper wires |
 
 ## Wiring
 
